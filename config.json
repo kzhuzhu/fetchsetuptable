@@ -1,0 +1,7 @@
+{
+  "model_type": "fetch_policy",
+  "framework": "onnx",
+  "state_dim": 30,
+  "action_dim": 13,
+  "task": "Set up the table"
+}
